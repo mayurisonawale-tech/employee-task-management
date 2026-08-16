@@ -1,0 +1,18 @@
+# Angular
+ETM-Frontend/Employee-task-management/node_modules/
+ETM-Frontend/Employee-task-management/dist/
+
+# Node backend
+ETM-backend/employee-task-management-api/node_modules/
+
+# Environment files
+.env
+*.env
+ETM-backend/employee-task-management-api/.env
+
+# Angular cache
+.angular/
+
+# OS files
+.DS_Store
+Thumbs.db
